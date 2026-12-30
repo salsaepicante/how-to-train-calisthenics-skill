@@ -1,8 +1,8 @@
 # how_to_train_calisthenics
 
-A skill for Claude Code that helps plan, review and generate calisthenics training: weekly structure, session order, sets, reps, holds, rest, skill progressions, and front lever pull-up technique.
+A skill for Claude Code that helps plan, review and generate calisthenics training: weekly structure, session order, sets, reps, holds, rest, skill progressions, front lever pull-up and planche technique.
 
-It is distilled from seven YouTube videos by calisthenics athletes and coaches. The videos, timestamps, disagreements between the coaches, and claims to treat with care are listed in [references/sources.md](references/sources.md). Anything marked **[added]** does not come from the videos. This project is not affiliated with the video authors.
+It is distilled from twelve YouTube videos by calisthenics athletes and coaches. The videos, timestamps, disagreements between the coaches, and claims to treat with care are listed in [references/sources.md](references/sources.md). Anything marked **[added]** does not come from the videos. This project is not affiliated with the video authors.
 
 ## Install
 
@@ -18,6 +18,7 @@ Then start a new Claude Code session and type `/how_to_train_calisthenics`, or j
 
 - `SKILL.md`: principles, weekly and session structure, mistakes, example session, rules for apps
 - `references/front-lever.md`: front lever and front lever pull-up
+- `references/planche.md`: planche progressions, position, weekly split, handstand notes
 - `references/sources.md`: sources and disagreements
 
 ## Limits

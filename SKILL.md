@@ -5,12 +5,13 @@ description: Use when planning, reviewing or generating calisthenics training - 
 
 # How to train calisthenics
 
-Distilled from seven videos by five coaches/athletes. Core idea: **pick one or two goal skills, train them specifically and fresh, build muscle with basics afterwards, and keep effort low enough that you recover before the next session.**
+Distilled from twelve videos by calisthenics coaches and athletes. Core idea: **pick one or two goal skills, train them specifically and fresh, build muscle with basics afterwards, and keep effort low enough that you recover before the next session.**
 
 Items marked **[added]** are not from the videos. Keep that distinction when you answer: never present an [added] number, or one of your own, as coming from the sources.
 
 - Where the coaches disagree, timestamps, and claims to treat with care: [references/sources.md](references/sources.md)
 - Front lever and front lever pull-up technique: [references/front-lever.md](references/front-lever.md)
+- Planche: position, progressions with target seconds, weekly split, plus handstand notes: [references/planche.md](references/planche.md)
 
 ## Before you write a plan
 
@@ -32,7 +33,7 @@ Find out these five things. Ask for what is missing; do not guess.
 6. **Phases.** A month or two on base strength and muscle can set up a later skill phase.
 7. **Individual differences.** Injury history and anatomy change exercise choice, not the principles.
 
-Leverage is the load: tuck → advanced tuck → straddle → full. Do not skip ahead until the current step is solid. Tendons adapt gradually, so raise intensity, volume or frequency one at a time.
+Leverage is the load: tuck → advanced tuck → pike straddle or super advanced tuck → straddle → full. Do not skip ahead until the current step is solid; about 8 clean seconds is a good working rule. After that, longer holds add little: move towards the next step with a light band or a half step. Tendons adapt gradually, so raise intensity, volume or frequency one at a time.
 
 ## Set the week: frequency decides effort
 
@@ -44,7 +45,7 @@ Frequency, volume and intensity cannot all be high at once.
 | 4–7 | Stop at about 60–70% of what you could do that day (10 possible sets → do 6) | Shorter |
 | Twice a day | Low volume each time, easy variations; experienced athletes only | Minimal |
 
-- Default for most people: **2–4 sessions per week per skill**. Move towards daily practice only by lowering effort first.
+- Default for most people: **2–4 sessions per week per skill**; planche coaches lean towards 3–6. Split them into 1–2 intense days (hard step, short holds) and 2–3 volume days (easier step, longer holds). Move towards daily practice only by lowering effort first.
 - Rest days 1–3 per week, light days 0–2 per week, deload every 5–8 weeks.
 - Example weekly volume wave shown in one video, in sets: 10–14 → 12–16 → 14–18 → 16–20 → deload 6–10. The chart does not say per what; treat it as sets per muscle group **[added]**.
 
@@ -54,9 +55,9 @@ Skill first while fresh, basics last.
 
 | Block | What | Dose |
 |---|---|---|
-| 1. Activation | Same movement, thick band or easy progression | 1–2 sets. Stop at the point of most confidence, least fatigue |
+| 1. Activation | After 10–15 min of joint warm-up: same movement, thick band or easy progression | 1–2 sets. Stop at the point of most confidence, least fatigue |
 | 2. Top set | Hardest progression, no band | Do it early, not after many build-up sets |
-| 3. Skill strength | Hardest progression you can hold, or short combos | 3–5 sets of 6–12 s, rest 5–8 min; block lasts 30–45 min |
+| 3. Skill strength | Hardest progression you can hold, or short combos | 3–5 sets; 3–5 s holds on intense days, 6–12 s on volume days; rest 5–8 min (3–5 for beginners); block lasts 30–45 min |
 | 4. Time under tension | Light band or an easier lever with the same activation | A few sets, stop when quality drops |
 | 5. Basics | Push: pike, pseudo planche or elevated push-ups, deep dips. Pull: pull-ups, inverted rows | 8–20 reps, rest about 2 min |
 
@@ -74,7 +75,7 @@ Skill first while fresh, basics last.
 
 Separate two things:
 
-- **Form slips, activation holds** (slight pike, hips a little high, same shoulder position): acceptable on purpose, for a while, to build volume. Then clean it up.
+- **Form slips, activation holds** (for example legs a little below the line, shoulders and pelvis still correct): acceptable on purpose, for a while, to build volume. Then clean it up.
 - **Activation breaks** (shoulder blades lose their position, the lower back arches to finish the rep, a different muscle takes over): end the set. It does not transfer and raises injury risk.
 
 One coach rates form out of 10: dropping from 8 to 4–5 to build reps is fine, below 3 is not. Beginners and anyone relearning a movement should put quality first.
@@ -99,6 +100,7 @@ Small irritations are the first stage of an injury: cut intensity or volume stra
 | Harder lever before the current one is solid | Go back a step |
 | Every session to the limit | Leave sets in reserve; add easy days |
 | Top set after lots of build-up | Move it earlier |
+| Pushing past pain in wrist, elbow or biceps | Reduce load now; see Recovery |
 | Only band work, or no band work | Unassisted sets first, bands afterwards |
 | Not writing anything down | Log progression, seconds or reps, sets, band, how it felt |
 | Copying an elite athlete's routine | Copy the principle, scale the dose |
@@ -108,7 +110,7 @@ Small irritations are the first stage of an injury: cut intensity or volume stra
 Goal: advanced tuck. Current: 10 s clean tuck. No injuries. Exact picks are **[added]**; the structure and ranges follow the tables above.
 
 1. Activation: band-assisted tuck planche, 1–2 easy sets
-2. Top set: advanced tuck attempt, 1–2 sets
+2. Top set: half advanced tuck, or advanced tuck with a light band, 1–2 sets of 3–5 s
 3. Tuck planche 4 × 8 s, rest 5 min
 4. Planche lean 2 × 15 s, same shoulder position
 5. Pseudo planche push-ups 3 × 8–12, rest 2 min
@@ -129,8 +131,9 @@ Rules a generated plan must pass:
 - A deload lands every 5–8 weeks
 - Handstand practice is never set to failure
 - Reported pain lowers the load and never advances the progression
-- Thresholds for moving up a progression are the app's own choice; the videos give none except those in the front lever reference
+- Moving up a planche step needs the clean seconds in the planche reference; for other skills the threshold is the app's own choice, except those in the front lever reference
+- Never show a promised date for reaching a skill
 
 ## What the videos do not cover
 
-Leg training, complete beginner programs (first pull-up, first dip), mobility, rehab, and detailed planche or handstand technique. Say so when asked, and mark any answer as general knowledge.
+Leg training, complete beginner programs (first pull-up, first dip), mobility, rehab, and detailed handstand technique. Say so when asked, and mark any answer as general knowledge.
