@@ -23,3 +23,7 @@ Then start a new Claude Code session and type `/how_to_train_calisthenics`, or j
 ## Limits
 
 It does not cover leg training, complete beginner programs, mobility or rehab. It is general training information, not medical advice.
+
+## License
+
+[MIT](LICENSE)
