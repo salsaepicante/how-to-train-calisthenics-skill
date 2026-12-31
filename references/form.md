@@ -100,6 +100,7 @@ Show the matching picture when someone asks how a skill should look.
 ![Front lever](../assets/form/front-lever.png)
 ![Front lever progressions](../assets/form/front-lever-progressions.png)
 
+- Grip: false grip, with the wrist folded over the bar and the bar across the heel of the palm. The pictures of all front lever skills show it **[added]**
 - **Agreed:** elbows locked, shoulder blades down, glutes and abs tight, one line from shoulders to toes
 - Common faults: bent arms, and hips that fold so the legs sit too high
 - Aim for the shoulder blades back; full retraction is rare in the full hold (Simonster)

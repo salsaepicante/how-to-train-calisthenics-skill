@@ -8,6 +8,8 @@ Elite straight-arm skills load the elbows, biceps tendons and wrists heavily. Do
 
 ## Front lever family
 
+All front lever skills are shown with a false grip: wrist folded over the bar, bar across the heel of the palm. Huange and Xavier Cormier recommend it for the pull-up and the touch; for the other variations it is a choice of this guide **[added]**.
+
 ### Front lever pull-up
 
 ![Front lever pull-up](../assets/form/front-lever-pull-up.png)
@@ -91,7 +93,8 @@ Elite straight-arm skills load the elbows, biceps tendons and wrists heavily. Do
 ![One-arm handstand flag](../assets/form/one-arm-handstand-flag.png)
 
 - From a solid one-arm handstand, bend sideways through waist and hips until the legs are level, at 90° to the arm; the arm stays nearly vertical
-- Shoulder stays pushed up; head and free arm move to the other side as counterweight (Felix Ng)
+- Shoulder stays pushed up; the head goes to the other side of the arm (Felix Ng). The free hand can rest on the hip, as in the picture, or reach out to the side as a counterweight
+- Legs together. Parallettes make the balance easier to control and spare the wrist **[added]**
 - Train flags on two arms and side leans first
 
 ### 90 degree handstand push-up

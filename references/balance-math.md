@@ -25,11 +25,13 @@ In a static hold the centre of mass must sit exactly above the hands (planche, h
 
 | Front lever step | Arm angle | Shoulder load compared with full |
 |---|---|---|
-| Tuck | 17° | 52% |
-| Advanced tuck | 22° | 67% |
-| One leg | 26° | 79% |
-| Straddle | 31° | 91% |
-| Full | 34° | 100% |
+| Tuck | 15° | 49% |
+| Advanced tuck | 21° | 66% |
+| One leg | 25° | 78% |
+| Straddle | 29° | 90% |
+| Full | 32° | 100% |
+
+Front lever numbers are for a false grip. With a normal hanging grip the full angle comes out about 2° larger.
 
 Back lever full: about 46°. Reverse planche: about 34°. One-arm pull-up hang: body slants about 30° sideways. L-sit: shoulders about 14° behind the hands. Handstand: whole body tilts about 3°, because the balance point is in the palm, in front of the wrist.
 
