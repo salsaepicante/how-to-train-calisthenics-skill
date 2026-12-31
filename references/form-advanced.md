@@ -44,8 +44,9 @@ Elite straight-arm skills load the elbows, biceps tendons and wrists heavily. Do
 
 ![One-arm front lever pull-up](../assets/form/one-arm-front-lever-pull-up.png)
 
-- Clean one-arm front lever first; elbow close, hips level
-- **Note:** no spoken tutorial was found. The cues are carried over from the two skills it combines **[added]**
+- Hang along the bar, not across it. The body turns towards the working arm, with that shoulder on top; the free arm reaches past the head
+- Pull until the elbow is at about 90° and close to the ribs, forearm vertical; the body stays level and does not turn further
+- **Note:** no spoken tutorial was found. The position is read from training footage without commentary; clean one-arm front lever first **[added]**
 
 ## Back lever family
 
@@ -61,13 +62,15 @@ Elite straight-arm skills load the elbows, biceps tendons and wrists heavily. Do
 ![One-arm back lever](../assets/form/one-arm-back-lever.png)
 
 - Palms-down grip, easier on the tendons (Danube Calisthenics)
-- Shoulders and body in one line; a twisted version is the "fake" one
+- The bar runs along the body and the arm passes beside the waist; the free arm reaches forward as a counterweight
+- Shoulders and body in one line, chest to the floor; a twisted version is the "fake" one
 - Shift all the weight to one hand before letting go; releasing too early is the usual mistake
 
 ### Hefesto
 
 ![Hefesto](../assets/form/hefesto.png)
 
+- Bottom: arms straight up behind you, torso leaning forward, legs hanging. Middle: elbows high behind the back, palms on top of the bar. Top: chest up, bar behind the hips
 - Bar behind the back, firm false grip with thumbs around the bar; biceps and forearms do the pulling
 - Shoulders forward but the back stays neutral: do not round the spine (Tony Gaste with Nicky Lyan)
 - Base: palms-up back lever for about 10 s, false grip muscle-ups, good shoulder, elbow and wrist mobility
@@ -87,7 +90,7 @@ Elite straight-arm skills load the elbows, biceps tendons and wrists heavily. Do
 
 ![One-arm handstand flag](../assets/form/one-arm-handstand-flag.png)
 
-- From a solid one-arm handstand, bend sideways at the hips and bring the legs towards level
+- From a solid one-arm handstand, bend sideways through waist and hips until the legs are level, at 90° to the arm; the arm stays nearly vertical
 - Shoulder stays pushed up; head and free arm move to the other side as counterweight (Felix Ng)
 - Train flags on two arms and side leans first
 

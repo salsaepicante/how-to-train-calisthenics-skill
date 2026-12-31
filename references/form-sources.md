@@ -104,7 +104,7 @@ Read on 31 December 2026 from YouTube captions (mostly automatic): the basics ne
 
 ## Advanced skills
 
-Same method, for [form-advanced.md](form-advanced.md): only the technique passages of the captions were read. For the pelican the frames of the video were viewed instead.
+Same method, for [form-advanced.md](form-advanced.md): only the technique passages of the captions were read. For the pelican, one-arm front lever pull-up, one-arm back lever, hefesto and one-arm handstand flag, frames of the videos were viewed too.
 
 **90 degree handstand push-up**
 
@@ -181,6 +181,10 @@ Same method, for [form-advanced.md](form-advanced.md): only the technique passag
 - Bodysthenics: [How To Unlock A ONE ARM FRONT LEVER - Analytical Tutorial](https://www.youtube.com/watch?v=aL6KgQ4PdCs)
 - nordinWORKOUT: [ONE ARM FRONT LEVER TUTORIAL !! With Daniels Laizans](https://www.youtube.com/watch?v=CtQp6Q0kAFg)
 - The Jacked Vegan: [I Learnt the One Arm Front Lever in 30 Days - Here's How](https://www.youtube.com/watch?v=UAiWZGiVEnU)
+
+**One-arm front lever pull-up**
+
+- Noa Man WORKOUT: [The STRONGEST One Arm FRONT LEVER Pull Up Athlete in CALISTHENICS - Emanuele Majeli](https://www.youtube.com/watch?v=PyRLrcn4YFo) (footage without speech)
 
 **One-arm handstand**
 
