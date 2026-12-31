@@ -2,6 +2,8 @@
 
 Compared across 58 YouTube tutorials (3 to 5 per skill, different coaches) and a few written guides; the full list is in [form-sources.md](form-sources.md). "Agreed" means the coaches who cover that point say the same. **[added]** marks what is not from the sources. The pictures are original 3D renders of a muscle dummy: green frame is correct, red frame is a common mistake, red muscles work the most and orange ones help. Muscle colouring is general anatomy knowledge **[added]**. Arm angles were calculated so that the pose balances, see [balance-math.md](balance-math.md); they fit average proportions, not every body.
 
+More skills: [form-advanced.md](form-advanced.md).
+
 Show the matching picture when someone asks how a skill should look.
 
 **The same faults come up almost everywhere:** soft elbows on straight-arm skills, an arched lower back, shoulders creeping to the ears in anything except handstands, cut range of motion, and moving on too early. The usual cure is an easier version, glutes and abs tight, and filming from the side.
@@ -138,7 +140,7 @@ Show the matching picture when someone asks how a skill should look.
 ![One-arm pull-up](../assets/form/one-arm-pull-up.png)
 
 - **Agreed:** the shoulder pulls down before the elbow bends; the elbow stays close and points forward; body tight
-- A small turn of the body is normal, swinging is not
+- In the hang the body slants, with the hips under the hand (about 30° in the balance model **[added]**); a small turn is normal, swinging is not
 - Scapular pulls on one arm, uneven or archer pull-ups, light band help, slow negatives, weighted pull-ups with the same grip
 - Do not hurry. Pain on the inside of the elbow means less load
 

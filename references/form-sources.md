@@ -102,6 +102,147 @@ Read on 31 December 2026 from YouTube captions (mostly automatic): the basics ne
 - Paul Twyman: [How To Tuck Planche What to Do and Common Mistakes!](https://www.youtube.com/watch?v=n3_tnsFGG1k)
 - Radoslav⎮Calisthenics Mastery: [I Lost Years on Planche Because of These 3 Mistakes](https://www.youtube.com/watch?v=LiRG9yn8MOM)
 
+## Advanced skills
+
+Same method, for [form-advanced.md](form-advanced.md): only the technique passages of the captions were read. For the pelican the frames of the video were viewed instead.
+
+**90 degree handstand push-up**
+
+- Andry Strong: [90 Degree Handstand Push-Up - Full Tutorial (I Taught a 41-Year-Old)](https://www.youtube.com/watch?v=1A8vUebdYUA)
+- The Jacked Vegan: [THE SECRET TO THE 90 DEGREE HANDSTAND PUSHUP - THE ULTIMATE GUIDE](https://www.youtube.com/watch?v=IDEVXW5bwQ0)
+- Simonster Strength: [90 Degree Push Up Tutorial - Master the 90-degree-push](https://www.youtube.com/watch?v=SUUsvlLqzOE)
+- Sondre Berg: [90 Degree Handstand Push-Up Tutorial - The Ultimate Callisthenics Pushing Skill](https://www.youtube.com/watch?v=WjsqkfHFdPw)
+
+**Back lever pull-up**
+
+- BaristiWorkout: [Back Lever Pull-Up Tutorial with Adam Raw](https://www.youtube.com/watch?v=JGEBdK2fN4s)
+- Bodysthenics: [How To Do Back Lever PULL UPS - Perfect Form](https://www.youtube.com/watch?v=Tg-Sl5ZK0nk)
+- Felix Ng: [HOW TO BACK LEVER Pull-Up - Step By Step Tutorial (Everything you need to know!)](https://www.youtube.com/watch?v=va_LiQSSUu4)
+
+**Dragon squat**
+
+- Flow Motion Fitness: [How to Dragon Squat - Beginners Guide to Dragon Squats - Bodyweight Training Series (Part 1)](https://www.youtube.com/watch?v=8Cm9FyohJ5o)
+- Summerfunfitness: [How to Dragon Squat in 6 Minutes](https://www.youtube.com/watch?v=hm6WrUKWouo)
+- STRIQfit: [The Dragon Squat - Where to Start , Proper Progressions, and How to Achieve](https://www.youtube.com/watch?v=PRrb64GjqZ0)
+
+**Front lever press**
+
+- Supaclarkson: [Mastering the Elite Front Lever - A Complete Guide](https://www.youtube.com/watch?v=dsIkuWgzoBs)
+- Anton: [The Only Frontlever Guide You'll EVER Need.](https://www.youtube.com/watch?v=JbDaJ1Nwi-k)
+
+**Front lever pull-up**
+
+- Felix Ng: [How To FRONT LEVER PULL-UP Tutorial - Superhuman Pulling Strength!](https://www.youtube.com/watch?v=nOB5hcmXksQ)
+- Youssef moro: [THESE Are My TOP 4 exercises - Front Lever PULL UP 🔥](https://www.youtube.com/watch?v=tz9j7YEy0H8)
+- SW Academy: [From Beginner to Front Lever Pull-Up (FULL GUIDE)](https://www.youtube.com/watch?v=UPeJa9lQAHk)
+
+**Front lever touch**
+
+- The Jacked Vegan: [The Simple Method I used to Learn the Touch Front Lever in 30 Days!](https://www.youtube.com/watch?v=F1sDDoi-C68)
+- Xavier Cormier: [How to Unlock Super Human Strength! Touch Front Lever Tutorial](https://www.youtube.com/watch?v=Gf3MXSaeL_s)
+- Doctor Yaad: [How To Get Your First Front Lever Row/Touch](https://www.youtube.com/watch?v=kfOpiIuf_50)
+
+**Hefesto**
+
+- Felix Ng: [How To HEFESTO Tutorial - Build Insane Biceps!](https://www.youtube.com/watch?v=-Dd6xAxcRY4)
+- Nicky Lyan: [How to Hefesto with FW Champ TONY GASTE - HEFESTO TUTORIAL and TIPS](https://www.youtube.com/watch?v=_OGTvW5kgUI)
+- Vitaly Pavlenko: [HEFESTO Tutorial (6 Easy Steps to do this)](https://www.youtube.com/watch?v=kLz2S_magwY)
+- Bodysthenics: [How To HEFESTO - Step By Step Tutorial](https://www.youtube.com/watch?v=qSae5DzRJhI)
+
+**Iron cross**
+
+- Strength Project: [How to do the Iron Cross- Gymnastics Skill Training Tutorial](https://www.youtube.com/watch?v=BFswWFvqhoE)
+- Trainers Hate Him: [The TRUTH about the Iron Cross... - A Tutorial](https://www.youtube.com/watch?v=EvW5ohZD2vI)
+- saša venos: [Iron Cross Guide (Calisthenics)](https://www.youtube.com/watch?v=G_c62mhcDic)
+- XATCHOV: [-IN DEPTH- Iron Cross Tutorial By A Gymnast - CalisthenicsDude](https://www.youtube.com/watch?v=mDrxNmEa57o)
+
+**Maltese press and accessories**
+
+- Tyson Edwards: [BEST Exercises for Maltese](https://www.youtube.com/watch?v=neH8WB_CegA)
+- Nicky Lyan: [Learning the Hardest Calisthenics Skill in 30 Days (Maltese)](https://www.youtube.com/watch?v=WdQDtfJ1R7E)
+
+**Maltese**
+
+- Vitaly Pavlenko: [FULL MALTESE TUTORIAL (Time to Become a PRO Athlete)](https://www.youtube.com/watch?v=8sfMFFkqJz4)
+- The Jacked Vegan: [HOW To Train For The MALTESE PLANCHE (Best Exercises, Holds & Hacks) - ROAD TO MALTESE EP1](https://www.youtube.com/watch?v=frJM5dxJkOg)
+
+**Manna**
+
+- Nils Valkenborgh (AcroNils): [Tips and Tricks for Manna](https://www.youtube.com/watch?v=OLFnFSTqP_c)
+- Sid Paulson: [Manna progressions: Learning the manna](https://www.youtube.com/watch?v=oVG--o-Hgic)
+
+**One-arm back lever**
+
+- StevieStayFit: [How to achieve the One Arm Back Lever TUTORIAL](https://www.youtube.com/watch?v=Gnqsw3dtOWE)
+- Danube Calisthenics: [One Arm Backlever Tutorial -english subtitles/fullHD-](https://www.youtube.com/watch?v=z-mGLmetkTs)
+
+**One-arm front lever**
+
+- Bodysthenics: [How To Unlock A ONE ARM FRONT LEVER - Analytical Tutorial](https://www.youtube.com/watch?v=aL6KgQ4PdCs)
+- nordinWORKOUT: [ONE ARM FRONT LEVER TUTORIAL !! With Daniels Laizans](https://www.youtube.com/watch?v=CtQp6Q0kAFg)
+- The Jacked Vegan: [I Learnt the One Arm Front Lever in 30 Days - Here's How](https://www.youtube.com/watch?v=UAiWZGiVEnU)
+
+**One-arm handstand**
+
+- Supaclarkson: [Master The One Arm Handstand - Calisthenics Skill Tutorial](https://www.youtube.com/watch?v=56PcQ5JU9Sg)
+- Lauris Leikarts: [Master ONE ARM HANDSTAND In 3 Simple Steps (No BS Tutorial)](https://www.youtube.com/watch?v=CGblR7nIx9M)
+- sw_grisha: [One Arm Handstand Tutorial](https://www.youtube.com/watch?v=nnbiSTh3d04)
+- Andry Strong: [Easy Way to Learn One Arm HANDSTAND - Circus Method](https://www.youtube.com/watch?v=SiK1iqs9RSI)
+
+**One-arm handstand flag**
+
+- Felix Ng: [How To ONE ARM HANDSTAND FLAG Tutorial - Hardest Handstand Variation!](https://www.youtube.com/watch?v=-GB0ZnH7LEs)
+- Vitaly Pavlenko: [One Arm HANDSTAND FLAG Tutorial](https://www.youtube.com/watch?v=hMRjwxPBqfE)
+- Supaclarkson: [Master The One Arm Flag - Calisthenics Tutorial](https://www.youtube.com/watch?v=hUa1L3Q6HxI)
+- David Marion: [Flagging in Handstand!](https://www.youtube.com/watch?v=QUaZvGoOc_0)
+
+**Planche pelican**
+
+- KODINEG: [WORLD'S HARDEST PUSH UP: PELICAN PLANCHE - Street Workout Motivation](https://www.youtube.com/watch?v=BoclaU6_WjU)
+
+**Planche press**
+
+- The Jacked Vegan: [Do these 3 Things and you'll Planche Press Fast (Ft. Andry Strong)](https://www.youtube.com/watch?v=2crQtSOlxQM)
+- Nicky Lyan: [HOW TO PLANCHE PRESS: 3 Tips for CLEANER & STRONGER PLANCHE PRESSES](https://www.youtube.com/watch?v=cYaSxEcopxY)
+- Paul Twyman: [Beginners Guide to the Planche Press to Handstand](https://www.youtube.com/watch?v=SF91QHr7QwA)
+
+**Planche push-up**
+
+- Radoslav-Calisthenics Mastery: [Learning the Straddle Planche Push-Up Step by Step](https://www.youtube.com/watch?v=8z2Jmgf8GH8)
+- CHRIS HERIA: [How To Full Planche Push Up In 7 Steps](https://www.youtube.com/watch?v=A9tJDvRcqjE)
+- Bodysthenics: [PLANCHE Push Up - Do It CORRECTLY](https://www.youtube.com/watch?v=rT4T89igGi8)
+- FitnessFAQs: [How To Planche Push-Up (BEST PROGRESSIONS)](https://www.youtube.com/watch?v=TZ63httkob4)
+
+**Reverse planche**
+
+- Vitaly Pavlenko: [REVERSE PLANCHE Tutorial (And YES, it's Possible)](https://www.youtube.com/watch?v=3c-6wBfU2Bw)
+- Simonster Strength: [Build Back Strength For Calisthenics With This Exercise - REVERSE HYPER TUTORIAL](https://www.youtube.com/watch?v=Xs1szPEIT-A)
+- HaoNgai: [Can You Really Learn Reverse Planche in 5 Months? Here’s What Happened](https://www.youtube.com/watch?v=Xy1oN-_xdbQ)
+
+**Strict bar muscle-up**
+
+- Zdenek Latal: [How to Muscle Up Without Kipping (5 tips for you)](https://www.youtube.com/watch?v=kzkWfAiaNX0)
+- Pere Coll: [Strict Bar Muscle Up technique - How to do a Perfect Form Muscle Up -2020-](https://www.youtube.com/watch?v=qHWCx8LftkM)
+- Paul Twyman: [Quick FIX for the Strict Bar Muscle Up](https://www.youtube.com/watch?v=QkAAiY4S79c)
+- Gina Scarangella: [HOW TO STRICT MUSCLE UP](https://www.youtube.com/watch?v=RDXEKWaoCi4)
+
+**V-sit**
+
+- Calixpert: [6 Exercises To Learn The V-Sit](https://www.youtube.com/watch?v=m2Di7xThWx0)
+- Daniel Flefil: [HOW TO DO V-SIT LIKE A PRO - CALISTHENICS TUTORIAL](https://www.youtube.com/watch?v=u4GFwp7HVAM)
+- SaturnoMovement: [L-Sit to V-Sit Tutorial - l sit Workout & Tutorial (ft. Fitnessfaqs)](https://www.youtube.com/watch?v=XblDyJlfe3k)
+- The Flexibility Guy - Coach Elia: [The Most Accurate V-SIT TUTORIAL! How to Learn the V-SIT Step-by-Step.](https://www.youtube.com/watch?v=xkbtO8lq_Vc)
+
+**Victorian cross**
+
+- Bodysthenics: [How to do a VICTORIAN - Calisthenics & Streetworkout Tutorial](https://www.youtube.com/watch?v=7L5s19fhnps)
+- Huange: [How to Victorian](https://www.youtube.com/watch?v=UlUa_wm5Jtg)
+
+**Zanetti press**
+
+- Tom Merrick: [Dumbbells For Calisthenic Skills? (Planche, Press & Flexibility)](https://www.youtube.com/watch?v=E6NQgn4WVV4)
+- Andrew Alinda: [Zanetti Press Tutorial - Do It Right](https://www.youtube.com/watch?v=GkCiFxYlb_Q)
+
 ## Written guides
 
 - [Antranik: human flag](https://antranik.org/human-flag-tutorial/)

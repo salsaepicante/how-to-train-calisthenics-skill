@@ -1,16 +1,17 @@
 ---
 name: how_to_train_calisthenics
-description: Use when planning, reviewing or generating calisthenics training - workouts, weekly programs, skill progressions (planche, front lever, front lever pull-up, handstand, muscle-up), sets, reps, hold times, rest, frequency, deloads, plateaus, correct form or common mistakes in any of these, back lever, human flag, dragon flag, L-sit, dips, push-ups, pull-ups or pistol squats, overuse questions - and when building app features that create or validate workouts.
+description: Use when planning, reviewing or generating calisthenics training - workouts, weekly programs, skill progressions (planche, front lever, front lever pull-up, handstand, muscle-up), sets, reps, hold times, rest, frequency, deloads, plateaus, correct form or common mistakes in any of these, back lever, human flag, dragon flag, L-sit, dips, push-ups, pull-ups, squats, one-arm skills, hefesto, iron cross, maltese, victorian, V-sit or manna, overuse questions - and when building app features that create or validate workouts.
 ---
 
 # How to train calisthenics
 
-Training advice is distilled from twelve videos by calisthenics coaches and athletes; the form guide compares 58 more tutorials. Core idea: **pick one or two goal skills, train them specifically and fresh, build muscle with basics afterwards, and keep effort low enough that you recover before the next session.**
+Training advice is distilled from twelve videos by calisthenics coaches and athletes; the form guide compares more than 120 further tutorials. Core idea: **pick one or two goal skills, train them specifically and fresh, build muscle with basics afterwards, and keep effort low enough that you recover before the next session.**
 
 Items marked **[added]** are not from the videos. Keep that distinction when you answer: never present an [added] number, or one of your own, as coming from the sources.
 
 - **Correct form with muscle pictures for 14 skills**, common mistakes, where coaches agree: [references/form.md](references/form.md). Read it for any "is my form right" or "how should it look" question, and show the matching picture from `assets/form/`
 - Arm angles and shoulder load for each planche and front lever step, calculated from the centre of mass: [references/balance-math.md](references/balance-math.md)
+- **24 more skills with pictures** (front lever pull-up, touch and press, one-arm levers, back lever pull-up, hefesto, one-arm handstand and flag, 90 degree handstand push-up, planche press, push-up and pelican, maltese, zanetti press, iron cross, victorian, reverse planche, V-sit, manna, dragon squat, strict muscle-up): [references/form-advanced.md](references/form-advanced.md)
 - Where the coaches disagree, timestamps, and claims to treat with care: [references/sources.md](references/sources.md)
 - Front lever and front lever pull-up technique: [references/front-lever.md](references/front-lever.md)
 - Planche: position, progressions with target seconds, weekly split, plus handstand notes: [references/planche.md](references/planche.md)
@@ -138,4 +139,4 @@ Rules a generated plan must pass:
 
 ## What the videos do not cover
 
-Leg programs (only pistol squat form is covered), complete beginner programs (first pull-up, first dip), mobility and rehab. Say so when asked, and mark any answer as general knowledge.
+Leg programs (only pistol and dragon squat form is covered), complete beginner programs (first pull-up, first dip), mobility and rehab. Say so when asked, and mark any answer as general knowledge.

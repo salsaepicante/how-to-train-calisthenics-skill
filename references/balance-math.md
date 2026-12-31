@@ -31,13 +31,14 @@ In a static hold the centre of mass must sit exactly above the hands (planche, h
 | Straddle | 31° | 91% |
 | Full | 34° | 100% |
 
-Back lever full: about 46°. L-sit: shoulders about 14° behind the hands. Handstand: whole body tilts about 3°, because the balance point is in the palm, in front of the wrist.
+Back lever full: about 46°. Reverse planche: about 34°. One-arm pull-up hang: body slants about 30° sideways. L-sit: shoulders about 14° behind the hands. Handstand: whole body tilts about 3°, because the balance point is in the palm, in front of the wrist.
 
 "Load" is the horizontal distance from the shoulder to the hands, which sets the turning force the shoulders must hold at the same body weight.
 
 ## What it means in training
 
 - The jump from advanced tuck to straddle is large (about 68% to 91% in planche), which is why a half step or light band helps there
+- Maltese with straight arms on the floor only balances when the arms are within about 45° of the body
 - Straddle is only a little easier than full in this model; how wide someone can open the legs changes it a lot
 - Planche lean on the floor is not a balance: the feet carry weight, so the angle can be chosen freely
 
