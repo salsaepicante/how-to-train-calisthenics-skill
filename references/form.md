@@ -1,8 +1,8 @@
 # Correct form for the main skills
 
-Compared across 58 YouTube tutorials (3 to 5 per skill, different coaches) and a few written guides; the full list is in [form-sources.md](form-sources.md). "Agreed" means the coaches who cover that point say the same. **[added]** marks what is not from the sources. The sketches are original drawings: green is correct, red is a common mistake. They show positions, not exact joint angles for every body.
+Compared across 58 YouTube tutorials (3 to 5 per skill, different coaches) and a few written guides; the full list is in [form-sources.md](form-sources.md). "Agreed" means the coaches who cover that point say the same. **[added]** marks what is not from the sources. The pictures are original 3D renders of a muscle dummy: green frame is correct, red frame is a common mistake, red muscles work the most and orange ones help. Muscle colouring is general anatomy knowledge **[added]**. Arm angles were calculated so that the pose balances, see [balance-math.md](balance-math.md); they fit average proportions, not every body.
 
-Show the matching sketch when someone asks how a skill should look.
+Show the matching picture when someone asks how a skill should look.
 
 **The same faults come up almost everywhere:** soft elbows on straight-arm skills, an arched lower back, shoulders creeping to the ears in anything except handstands, cut range of motion, and moving on too early. The usual cure is an easier version, glutes and abs tight, and filming from the side.
 
@@ -22,7 +22,7 @@ Show the matching sketch when someone asks how a skill should look.
 
 ## Push-up
 
-![Push-up](../assets/form/push-up.svg)
+![Push-up](../assets/form/push-up.png)
 
 - **Agreed:** straight line from head to heels, glutes and abs on, neck neutral; forearms vertical; chest to the floor and full lockout; elbows point more back than out
 - Hands about shoulder width or a little wider. ATHLEAN-X uses 45–60° at the elbow and about 2 s down, 2 s up
@@ -30,7 +30,7 @@ Show the matching sketch when someone asks how a skill should look.
 
 ## Pull-up
 
-![Pull-up](../assets/form/pull-up.svg)
+![Pull-up](../assets/form/pull-up.png)
 
 - **Agreed:** pull the shoulders down before bending the elbows; elbows drive down and in; no swinging; lower under control; grip shoulder width up to about 1.5 times
 - Chin over the bar is the minimum; aim the chest at the bar
@@ -38,7 +38,7 @@ Show the matching sketch when someone asks how a skill should look.
 
 ## Dip
 
-![Dip](../assets/form/dip.svg)
+![Dip](../assets/form/dip.png)
 
 - **Agreed:** shoulders pressed down; at least 90° at the elbow; elbows point back, not wide; no kicking or swinging
 - Deeper than 90° only if the shoulders allow it without pain
@@ -48,7 +48,7 @@ Show the matching sketch when someone asks how a skill should look.
 
 ## Pistol squat
 
-![Pistol squat](../assets/form/pistol-squat.svg)
+![Pistol squat](../assets/form/pistol-squat.png)
 
 - **Agreed:** whole foot down including the heel; knee over the middle of the foot, never falling inwards; free leg straight and just off the floor
 - Let the knee travel forward; grip the floor with the toes to keep the arch of the foot
@@ -57,7 +57,7 @@ Show the matching sketch when someone asks how a skill should look.
 
 ## Muscle-up (bar)
 
-![Muscle-up](../assets/form/muscle-up.svg)
+![Muscle-up](../assets/form/muscle-up.png)
 
 - **Agreed:** it is mostly explosive pulling height; the chest then moves over the bar; press out like a straight bar dip
 - Calisthenicmovement asks for 12 clean pull-ups and 5 deep straight bar dips first
@@ -68,7 +68,7 @@ Show the matching sketch when someone asks how a skill should look.
 
 ## L-sit
 
-![L-sit](../assets/form/l-sit.svg)
+![L-sit](../assets/form/l-sit.png)
 
 - **Agreed:** elbows locked, shoulders pushed down away from the ears, knees locked, toes pointed
 - GMB: elbow pits forward, chest up, hips under the shoulders, eyes ahead
@@ -77,7 +77,7 @@ Show the matching sketch when someone asks how a skill should look.
 
 ## Handstand
 
-![Handstand](../assets/form/handstand.svg)
+![Handstand](../assets/form/handstand.png)
 
 - **Agreed:** hands shoulder width with fingers spread and gripping; elbows locked; shoulders pushed up to the ears; ribs in, pelvis slightly tucked; legs squeezed together, toes pointed
 - Do not tense at full power: Yellow Dude suggests about 40% in abs and glutes
@@ -86,7 +86,7 @@ Show the matching sketch when someone asks how a skill should look.
 
 ## Handstand push-up
 
-![Handstand push-up](../assets/form/handstand-push-up.svg)
+![Handstand push-up](../assets/form/handstand-push-up.png)
 
 - **Agreed:** shoulders move forward as you lower, so the head lands in front of the hands and forms a triangle with them; press overhead, not forwards like a push-up; lock out and push tall at the top
 - Lower slowly and never drop onto the head. Use a mat **[added]**
@@ -95,8 +95,8 @@ Show the matching sketch when someone asks how a skill should look.
 
 ## Front lever
 
-![Front lever](../assets/form/front-lever.svg)
-![Front lever progressions](../assets/form/front-lever-progressions.svg)
+![Front lever](../assets/form/front-lever.png)
+![Front lever progressions](../assets/form/front-lever-progressions.png)
 
 - **Agreed:** elbows locked, shoulder blades down, glutes and abs tight, one line from shoulders to toes
 - Common faults: bent arms, and hips that fold so the legs sit too high
@@ -106,7 +106,7 @@ Show the matching sketch when someone asks how a skill should look.
 
 ## Back lever
 
-![Back lever](../assets/form/back-lever.svg)
+![Back lever](../assets/form/back-lever.png)
 
 - **Agreed:** elbows locked; shoulder blades **forward**, the opposite of front lever; glutes and abs tight; body level, face down
 - Start with a palms-down (pronated) grip. Palms-up loads the biceps and elbows much more; move to it slowly later (Sondre Berg)
@@ -116,7 +116,7 @@ Show the matching sketch when someone asks how a skill should look.
 
 ## Human flag
 
-![Human flag](../assets/form/human-flag.svg)
+![Human flag](../assets/form/human-flag.png)
 
 - **Agreed:** both arms straight; the bottom arm pushes as long as possible, the top arm pulls as short as possible; body sideways in one line
 - Hands fairly wide. Too narrow is much harder; the head should clear the pole
@@ -126,7 +126,7 @@ Show the matching sketch when someone asks how a skill should look.
 
 ## Dragon flag
 
-![Dragon flag](../assets/form/dragon-flag.svg)
+![Dragon flag](../assets/form/dragon-flag.png)
 
 - **Agreed:** one straight line from shoulders to feet, pelvis tucked, glutes on; weight on the upper back, not the neck; lower slowly
 - The two main faults are folding at the hips and arching the lower back
@@ -135,7 +135,7 @@ Show the matching sketch when someone asks how a skill should look.
 
 ## One-arm pull-up
 
-![One-arm pull-up](../assets/form/one-arm-pull-up.svg)
+![One-arm pull-up](../assets/form/one-arm-pull-up.png)
 
 - **Agreed:** the shoulder pulls down before the elbow bends; the elbow stays close and points forward; body tight
 - A small turn of the body is normal, swinging is not
@@ -144,8 +144,8 @@ Show the matching sketch when someone asks how a skill should look.
 
 ## Planche
 
-![Planche](../assets/form/planche.svg)
-![Planche progressions](../assets/form/planche-progressions.svg)
+![Planche](../assets/form/planche.png)
+![Planche progressions](../assets/form/planche-progressions.png)
 
 - **Agreed:** elbows locked, shoulder blades forward and down, pelvis tucked, push away from the floor as high as possible
 - In the tuck, do not rest the knees on the arms (Paul Twyman)

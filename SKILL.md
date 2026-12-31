@@ -9,7 +9,8 @@ Training advice is distilled from twelve videos by calisthenics coaches and athl
 
 Items marked **[added]** are not from the videos. Keep that distinction when you answer: never present an [added] number, or one of your own, as coming from the sources.
 
-- **Correct form with sketches for 14 skills**, common mistakes, where coaches agree: [references/form.md](references/form.md). Read it for any "is my form right" or "how should it look" question, and show the matching sketch from `assets/form/`
+- **Correct form with muscle pictures for 14 skills**, common mistakes, where coaches agree: [references/form.md](references/form.md). Read it for any "is my form right" or "how should it look" question, and show the matching picture from `assets/form/`
+- Arm angles and shoulder load for each planche and front lever step, calculated from the centre of mass: [references/balance-math.md](references/balance-math.md)
 - Where the coaches disagree, timestamps, and claims to treat with care: [references/sources.md](references/sources.md)
 - Front lever and front lever pull-up technique: [references/front-lever.md](references/front-lever.md)
 - Planche: position, progressions with target seconds, weekly split, plus handstand notes: [references/planche.md](references/planche.md)

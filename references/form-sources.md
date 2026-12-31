@@ -1,6 +1,6 @@
 # Sources for the form guide
 
-Read on 31 December 2026 from YouTube captions (mostly automatic): the basics nearly in full, the other skills through their technique passages. Frames were checked for the videos marked with *; the rest were not watched. No footage or images from the videos are used.
+Read on 31 December 2026 from YouTube captions (mostly automatic): the basics nearly in full, the other skills through their technique passages. Frames were checked for the videos marked with *; the rest were not watched. No footage or images from the videos are used. A few public photos were looked at to sanity-check the calculated angles; none are included.
 
 ## Pull-up
 
