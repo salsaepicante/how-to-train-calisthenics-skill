@@ -1,14 +1,15 @@
 ---
 name: how_to_train_calisthenics
-description: Use when planning, reviewing or generating calisthenics training - workouts, weekly programs, skill progressions (planche, front lever, front lever pull-up, handstand, muscle-up), sets, reps, hold times, rest, frequency, deloads, plateaus, form or overuse questions - and when building app features that create or validate workouts.
+description: Use when planning, reviewing or generating calisthenics training - workouts, weekly programs, skill progressions (planche, front lever, front lever pull-up, handstand, muscle-up), sets, reps, hold times, rest, frequency, deloads, plateaus, correct form or common mistakes in any of these, back lever, human flag, dragon flag, L-sit, dips, push-ups, pull-ups or pistol squats, overuse questions - and when building app features that create or validate workouts.
 ---
 
 # How to train calisthenics
 
-Distilled from twelve videos by calisthenics coaches and athletes. Core idea: **pick one or two goal skills, train them specifically and fresh, build muscle with basics afterwards, and keep effort low enough that you recover before the next session.**
+Training advice is distilled from twelve videos by calisthenics coaches and athletes; the form guide compares 58 more tutorials. Core idea: **pick one or two goal skills, train them specifically and fresh, build muscle with basics afterwards, and keep effort low enough that you recover before the next session.**
 
 Items marked **[added]** are not from the videos. Keep that distinction when you answer: never present an [added] number, or one of your own, as coming from the sources.
 
+- **Correct form with sketches for 14 skills**, common mistakes, where coaches agree: [references/form.md](references/form.md). Read it for any "is my form right" or "how should it look" question, and show the matching sketch from `assets/form/`
 - Where the coaches disagree, timestamps, and claims to treat with care: [references/sources.md](references/sources.md)
 - Front lever and front lever pull-up technique: [references/front-lever.md](references/front-lever.md)
 - Planche: position, progressions with target seconds, weekly split, plus handstand notes: [references/planche.md](references/planche.md)
@@ -136,4 +137,4 @@ Rules a generated plan must pass:
 
 ## What the videos do not cover
 
-Leg training, complete beginner programs (first pull-up, first dip), mobility, rehab, and detailed handstand technique. Say so when asked, and mark any answer as general knowledge.
+Leg programs (only pistol squat form is covered), complete beginner programs (first pull-up, first dip), mobility and rehab. Say so when asked, and mark any answer as general knowledge.
